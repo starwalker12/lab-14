@@ -81,7 +81,7 @@ export default function SumFunctionCard() {
   return (
     <Card className="w-full">
       <CardHeader>
-        <CardTitle className="font-headline text-2xl">Sum Function</CardTitle>
+        <CardTitle as="h2" className="font-headline text-2xl">Sum Function</CardTitle>
         <CardDescription>
           Adds two numbers together using a simple function.
         </CardDescription>

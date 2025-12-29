@@ -83,7 +83,7 @@ export default function DynamicTicketPricingCard() {
   return (
     <Card className="w-full">
       <CardHeader>
-        <CardTitle className="font-headline text-2xl">Dynamic Ticket Pricing</CardTitle>
+        <CardTitle as="h2" className="font-headline text-2xl">Dynamic Ticket Pricing</CardTitle>
         <CardDescription>
           Calculates ticket price based on demand and time.
         </CardDescription>
